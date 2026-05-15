@@ -1,46 +1,105 @@
-# Procalax - Professional Calculator Application
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/Thogaruchesti-hemanth/ProCalx/blob/Version-2.0.0/license)
+# CalcNova - Smart Multi-Utility Calculator App
 
-Procalax is a comprehensive calculator application designed for professionals, students, and everyday users. Offering a suite of specialized calculation tools within an intuitive interface, it combines powerful functionality with modern design principles.
+CalcNova is a modern all-in-one calculator and utility application developed for students, professionals, engineers, and everyday users. The application combines advanced calculation tools, unit conversions, financial utilities, and productivity-focused features within a sleek and responsive Flutter interface.
 
-## 🌟 Key Features
+---
 
-### Core Functionalities
-- **Basic Calculator**: Clean interface for arithmetic operations
-- **Loan Calculator**: EMI, interest rate, and repayment schedule calculations
-- **Unit Conversion**: Real-time conversion across multiple categories:
-  - Length (meters, feet, inches, etc.)
-  - Area (square meters, square feet, acres)
-  - Weight (kg, lbs, ounces)
-  - Volume (liters, gallons, cubic meters)
-  - Data Storage (bytes, KB, MB, GB, TB)
-  - Temperature (Celsius, Fahrenheit, Kelvin)
-- **BMI Calculator**: Health metric calculation with categorization
+# 🚀 Features
 
-### Enhanced User Experience
-- 🕶️ **Dark/Light Theme**: Adaptive theming system
-- 📚 **Calculation History**: Persistent storage with management options
-- 🔢 **Precision Control**: Configurable decimal accuracy
-- 📱 **Responsive Design**: Optimized for all screen sizes
+## 🧮 Smart Calculator Modules
 
-## 🚧 Planned Features
-- Real-time currency conversion (API integration)
-- Scientific calculator functions
-- Multi-language localization
-- Customizable unit presets
+### ✅ Basic Calculator
 
-## 🧰 Technical Implementation
+* Perform standard arithmetic operations
+* Responsive button layout
+* Real-time expression evaluation
 
-### Technology Stack
-- **Framework**: Flutter (cross-platform compatibility)
-- **Language**: Dart (null-safe implementation)
-- **State Management**: Provider pattern with setState
-- **Persistence**: SharedPreferences for history storage
-- **Architecture**: Modular component-based design
+### ✅ Scientific & Formula Calculations
 
-## ScreenShorts
+* Percentage calculations
+* Ratio and proportion calculations
+* Equation solving
+* Fraction calculations
+* Average calculations
+
+### ✅ Financial Tools
+
+* Loan EMI Calculator
+* Interest Calculator
+* Tax and percentage estimation
+* Repayment calculations
+
+### ✅ Health & Lifestyle Utilities
+
+* BMI Calculator
+* Age Calculator
+* Time interval calculations
+
+### ✅ Powerful Unit Converter
+
+Supports multiple categories:
+
+* 📏 Length Conversion
+* 🌡️ Temperature Conversion
+* ⚖️ Weight Conversion
+* 💾 Data Storage Conversion
+* 🧪 Volume Conversion
+* 📐 Area Conversion
+* ⏰ Time Conversion
+
+### ✅ Developer Utilities
+
+* JSON Formatter
+* Base64 Converter
+* Color Code Converter
+
+---
+
+# 🎨 User Experience Features
+
+* 🌙 Dark & Light Theme Support
+* 📱 Fully Responsive UI
+* ⚡ Fast Calculation Engine
+* 🧠 Clean Navigation System
+* 📚 Persistent Calculation History
+* 🔍 Search Functionality for Tools
+* 🎯 Minimal and Professional Design
+
+---
+
+# 🛠️ Technology Stack
+
+| Technology        | Usage                          |
+| ----------------- | ------------------------------ |
+| Flutter           | Cross-platform App Development |
+| Dart              | Programming Language           |
+| Provider          | State Management               |
+| SharedPreferences | Local Storage                  |
+| Material UI       | Responsive Interface           |
+
+---
+
+# 🏗️ Architecture Overview
+
+```plaintext
+lib/
+├── main.dart
+├── screens/
+│   ├── calculator/
+│   ├── converters/
+│   ├── finance/
+│   ├── health/
+│   └── utilities/
+├── custom_widgets/
+├── provider/
+├── utils/
+├── functionalities/
+└── models/
+```
+
+---
+
+# 📸 Application Screens
 
 <table>
   <tr>
@@ -48,92 +107,83 @@ Procalax is a comprehensive calculator application designed for professionals, s
     <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-2.png?raw=true" width="150"/></td>
     <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-3.png?raw=true" width="150"/></td>
     <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-4.png?raw=true" width="150"/></td>
-    <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-5.png?raw=true" width="150"/></td>
-    <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-6.png?raw=true" width="150"/></td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-7.png?raw=true" width="150"/></td>
-    <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-8.png?raw=true" width="150"/></td>
-    <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-9.png?raw=true" width="150"/></td>
-    <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-10.png?raw=true" width="150"/></td>
-    <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-11.png?raw=true" width="150"/></td>
-    <td><img src="https://github.com/Thogaruchesti-hemanth/ProCalx/blob/main/assets/output/screen-12.png?raw=true" width="150"/></td>
   </tr>
 </table>
 
+---
 
-### Project Structure
-```plaintext
-lib/
-├── main.dart                # Application entry point
-├── screens/                 # UI View controllers
-│   ├── home_screen.dart     # Main navigation hub
-│   ├── calculator/          # Calculation modules
-│   ├── converters/          # Unit conversion handlers
-│   └── bmi/                 # Health calculation logic
-├── widgets/                 # Reusable UI components
-├── utils/                   # Helper functions & constants
-│   ├── calculation.dart     # Core math operations
-│   ├── converters/          # Conversion algorithms
-│   └── theme.dart           # Theme configuration
-└── models/                  # Data structures
+# 📦 Installation Guide
+
+## Prerequisites
+
+* Flutter SDK 3.0+
+* Dart SDK 2.17+
+* Android Studio / VS Code
+
+---
+
+# ▶️ How to Run the Project
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/yourusername/calcnova.git
+cd calcnova
 ```
-## 🚀 Getting Started 
-Prerequisites
-- Flutter SDK (version 3.0 or higher)
-- Dart SDK (version 2.17 or higher)
-- IDE (VS Code or Android Studio recommended)
 
-## 🧪 How to Run
+## 2️⃣ Install Dependencies
 
-1. **Clone the Repository**
+```bash
+flutter pub get
+```
 
-   ```bash
-   git clone https://github.com/yourusername/procalax.git
-   cd procalax
-   ```
+## 3️⃣ Run Application
 
-2. **Install Dependencies**
+```bash
+flutter run
+```
 
-   ```bash
-   flutter pub get
-   ```
+---
 
-3. **Run the App**
+# 🔮 Upcoming Features
 
-   ```bash
-   flutter run
-   ```
+| Feature                  | Status         |
+| ------------------------ | -------------- |
+| Currency Converter API   | 🚧 In Progress |
+| Scientific Calculator    | 🚧 Planned     |
+| Cloud Sync               | 🚧 Planned     |
+| Multi-language Support   | 🚧 Planned     |
+| Voice-based Calculations | 🚧 Planned     |
 
-## 📊 Roadmap
+---
 
-Feature | Status
----|---
-Basic Calculator | ✅ Implemented
-Unit Conversion | ✅ Implemented
-Loan Calculator | ✅ Implemented
-BMI Calculator | ✅ Implemented
-Currency Conversion | ⏳ In Progress
-Scientific Functions | ⏳ Planned
-Localization | ⏳ Planned
+# 📈 Project Highlights
 
-## 🤝 Contribution Guidelines
+* Developed using clean modular architecture
+* Supports Android, Web, Windows, Linux, and macOS
+* Optimized for smooth performance and scalability
+* Beginner-friendly yet feature-rich implementation
 
-Contributions are welcome through GitHub Issues and Pull Requests. Please follow these steps:
+---
 
-1. **Fork the repository**
-2. **Create a feature branch**  
-   `git checkout -b feature/your-feature`
-3. **Commit your changes** with descriptive messages
-4. **Push to your branch**  
-   `git push origin feature/your-feature`
-5. **Open a Pull Request**
+# 🤝 Contribution Guidelines
 
-## 📄 License
+Contributions are welcome.
 
-Distributed under the MIT License. See `LICENSE` for full terms.
+1. Fork the repository
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
 
-## 📬 Contact
+---
 
-**Sai Hemanth** - Flutter Developer  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin)](https://www.linkedin.com/in/thogaruchesti-hemanth/)
+# 📄 License
+
+This project is open-source and available for educational and development purposes.
+
+---
+
+# ⭐ Final Note
+
+CalcNova is designed to simplify calculations and productivity tasks by integrating multiple utilities into a single smart application. The project demonstrates Flutter development skills, UI/UX design principles, modular architecture, and practical utility implementation.
